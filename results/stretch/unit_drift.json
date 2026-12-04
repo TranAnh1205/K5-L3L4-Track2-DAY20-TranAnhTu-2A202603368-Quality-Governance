@@ -1,0 +1,14 @@
+{
+  "contract_changes": [
+    {
+      "column": "ship_distance",
+      "from": "km",
+      "to": "m",
+      "change": "major"
+    }
+  ],
+  "runtime_check": {
+    "median_ratio": 1000.0,
+    "action": "BLOCK"
+  }
+}

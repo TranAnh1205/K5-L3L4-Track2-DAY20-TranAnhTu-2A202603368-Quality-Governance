@@ -1,0 +1,26 @@
+{
+  "completed": [
+    {
+      "upstream": "n20_orders_daily.ingest_orders",
+      "downstream": "n20_orders_daily.normalize_orders",
+      "dataset": "bronze.order_events"
+    },
+    {
+      "upstream": "n20_orders_daily.normalize_orders",
+      "downstream": "n20_orders_daily.publish_gold",
+      "dataset": "silver.orders"
+    },
+    {
+      "upstream": "n20_orders_daily.normalize_orders",
+      "downstream": "n20_orders_daily.serve_orders_agent",
+      "dataset": "silver.orders"
+    }
+  ],
+  "failed": [
+    {
+      "upstream": "n20_orders_daily.ingest_orders",
+      "downstream": "n20_orders_daily.normalize_orders",
+      "dataset": "bronze.order_events"
+    }
+  ]
+}
